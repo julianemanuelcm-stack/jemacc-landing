@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Jemacc</title>
+<meta name="description" content="Contanos de tu negocio y te respondemos por WhatsApp o por mail. Contenido con presencia semanal en CABA y GBA.">
+<meta name="theme-color" content="#1A1A1A">
+<meta property="og:title" content="Contacto — Jemacc">
+<meta property="og:description" content="Contanos de tu negocio y te respondemos por WhatsApp o por mail. Contenido con presencia semanal en CABA y GBA.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.jemacc.com/contacto">
+<meta property="og:site_name" content="Jemacc">
+<meta property="og:locale" content="es_AR">
+<meta property="og:image" content="https://www.jemacc.com/img/og-jemacc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jemacc. Una persona real, en tu negocio, todas las semanas.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.jemacc.com/contacto">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/jemacc.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="nav-pill">
+    <a href="/" class="nav-logo" aria-label="Jemacc — inicio"><img src="/img/logo-light.png" alt="Jemacc" width="94" height="24"></a>
+    <ul class="nav-links">
+      <li><a href="/#sistema">Método</a></li><li><a href="/#resultados">Resultados</a></li><li><a href="/#faq">Preguntas</a></li><li><a href="/otros-servicios">Otros servicios</a></li><li><a href="/founder">Founder</a></li><li><a href="/contacto" aria-current="page">Contacto</a></li>
+      <li class="nav-cta-li"><a href="https://wa.me/5491123866421?text=Hola%2C%20quiero%20agendar%20una%20llamada%20de%2020%20minutos%20sobre%20Motor%20de%20Creativos" class="nav-cta" target="_blank" rel="noopener">Hablemos →</a></li>
+    </ul>
+    <a href="https://wa.me/5491123866421?text=Hola%2C%20quiero%20agendar%20una%20llamada%20de%2020%20minutos%20sobre%20Motor%20de%20Creativos" class="nav-cta" target="_blank" rel="noopener">Hablemos →</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menú" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-intro">
+        <span class="tag reveal">Contacto</span>
+        <h1 class="display display-long reveal d1">Contanos <span class="serif">de tu negocio.</span></h1>
+        <p class="lead reveal d2">Dejanos tus datos y te respondemos por WhatsApp o por mail.</p>
+        <p class="contact-alt reveal d2">¿Preferís escribir directo? <a href="https://wa.me/5491123866421?text=Hola%2C%20quiero%20agendar%20una%20llamada%20de%2020%20minutos%20sobre%20Motor%20de%20Creativos" target="_blank" rel="noopener">Hablemos por WhatsApp</a></p>
+      </div>
+      <form class="form reveal d1" id="form-contacto" action="https://api.web3forms.com/submit" method="POST">
+        <!-- REEMPLAZAR value por la Access Key de Web3Forms (es pública, puede estar en el código) -->
+        <input type="hidden" name="access_key" value="WEB3FORMS_KEY_PENDIENTE">
+        <input type="hidden" name="subject" value="Nueva consulta desde jemacc.com">
+        <input type="hidden" name="from_name" value="Formulario jemacc.com">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" maxlength="100" required></div>
+        <div class="field"><label for="f-negocio">Negocio o empresa</label><input id="f-negocio" name="negocio" type="text" autocomplete="organization" maxlength="120" required></div>
+        <div class="field"><label for="f-wa">WhatsApp</label><input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="11 1234 5678" pattern="[0-9+\(\)\s\-]{8,25}" title="Un número de teléfono, con código de área" required></div>
+        <div class="field"><label for="f-mail">Mail <small>(opcional)</small></label><input id="f-mail" name="email" type="email" autocomplete="email" maxlength="150"></div>
+        <div class="field full"><label for="f-servicio">¿Qué necesitás?</label>
+          <select id="f-servicio" name="servicio" required>
+            <option value="" selected disabled>Elegí una opción</option>
+            <option>Motor de Creativos: presencia semanal</option>
+            <option>Marca y confianza para empresas</option>
+            <option>Cobertura de eventos</option>
+            <option>Grabación presencial de reels</option>
+            <option>Edición de video</option>
+            <option>Contenido UGC</option>
+            <option>Todavía no lo sé</option>
+          </select></div>
+        <div class="field full"><label for="f-mensaje">Contanos un poco más <small>(opcional)</small></label><textarea id="f-mensaje" name="mensaje" rows="4" maxlength="2000"></textarea></div>
+        <button type="submit" class="btn btn-primary full">Enviar consulta<span class="ico">→</span></button>
+        <p class="form-msg full" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <img src="/img/logo-light.png" alt="Jemacc" width="102" height="26">
+      <p>Motor de Creativos — contenido orgánico dentro de tu negocio.</p>
+    </div>
+    <p>© 2026 Jemacc. Todos los derechos reservados. · <a href="#">Política de privacidad</a></p>
+  </div>
+</footer>
+<script src="/js/jemacc.js"></script>
+<script src="/js/analytics.js"></script>
+<script src="/js/contacto.js"></script>
+</body>
+</html>
