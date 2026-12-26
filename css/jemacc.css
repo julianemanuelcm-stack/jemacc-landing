@@ -728,3 +728,13 @@ button { font: inherit; cursor: pointer; }
 .form-msg a { color: var(--orange-deep); font-weight: 600; }
 @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .form { grid-template-columns: 1fr; } }
+
+/* ---------- Textos legales ---------- */
+.legal { font-size: 18px; gap: 16px; }
+.legal h2 { margin-top: 28px; font-size: clamp(22px, 2.4vw, 30px); font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+.legal h2:first-child { margin-top: 0; }
+.legal ul { display: grid; gap: 12px; padding-left: 22px; color: #3a3a3a; }
+.legal a { color: var(--orange-deep); font-weight: 600; overflow-wrap: anywhere; }
+.legal code { font-family: var(--mono); font-size: .85em; overflow-wrap: anywhere; }
+.legal mark { background: var(--orange-glow); color: var(--black); padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+.legal .legal-note { padding: 18px 20px; border-left: 4px solid var(--orange); background: var(--white); font-size: 16px; }
