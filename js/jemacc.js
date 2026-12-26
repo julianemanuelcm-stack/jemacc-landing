@@ -29,6 +29,18 @@
     });
   }
 
+  // Embeds de Instagram: título accesible para cada iframe
+  function titleEmbeds() {
+    d.querySelectorAll(".reel-media iframe:not([title])").forEach(function (f) {
+      var sec = f.closest("section"), h = sec && sec.querySelector("h2");
+      f.title = "Reel de Instagram" + (h ? ": " + h.textContent.trim() : "");
+    });
+  }
+  if (d.querySelector(".reel-media, #res-panels") && "MutationObserver" in window) {
+    new MutationObserver(titleEmbeds).observe(d.body, { childList: true, subtree: true });
+    titleEmbeds();
+  }
+
   // Ticker: duplicar contenido para loop continuo
   var track = d.querySelector('.ticker-track');
   if (track) { track.innerHTML = track.innerHTML + track.innerHTML; }
