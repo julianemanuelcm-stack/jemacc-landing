@@ -1,14 +1,12 @@
 /* Jemacc — analítica (Google Analytics 4)
-   ============================================================
-   >>> REEMPLAZAR ACÁ: poner el ID de medición real de GA4 <<<
-   Mientras diga G-XXXXXXXXXX no se carga nada de Google.
-   ============================================================ */
+   ID de medición del flujo web de Jemacc. Mide visitas, clics al WhatsApp
+   (click_whatsapp) y formularios enviados (generate_lead, en contacto.js). */
 (function () {
-  var GA_ID = 'G-XXXXXXXXXX';
+  var GA_ID = 'G-GRTTHJQQYN';
 
   // Solo mide en el sitio en producción, no en los Preview ni en local.
   var HOSTS = ['jemacc.com', 'www.jemacc.com'];
-  if (GA_ID === 'G-XXXXXXXXXX' || HOSTS.indexOf(location.hostname) === -1) return;
+  if (HOSTS.indexOf(location.hostname) === -1) return;
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
